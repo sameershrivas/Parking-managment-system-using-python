@@ -1,4 +1,4 @@
-# 🚗 Parking Management System - Cross-Platform Setup Guide
+#  Parking Management System - Cross-Platform Setup Guide
 
 ## Quick Start
 **Just want to run the app?** 
