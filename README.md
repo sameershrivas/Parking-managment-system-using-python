@@ -252,6 +252,6 @@ The application is designed to be maintenance-free:
 
 ---
 
-** Enjoy using the Modern Parking Management System!
+ Enjoy using the Modern Parking Management System!
 
 *Compatible with Windows 10/11, macOS 10.14+, and Linux distributions with Python 3.8+*
