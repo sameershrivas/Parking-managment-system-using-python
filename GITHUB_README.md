@@ -72,7 +72,7 @@ python3 parking_app.py
 
 ## 🛠️ Installation
 
-### Step 1: Clone the Repository
+### Step 1 Clone the Repository
 ```bash
 git clone https://github.com/jayshree/parking-management-system.git
 cd parking-management-system
