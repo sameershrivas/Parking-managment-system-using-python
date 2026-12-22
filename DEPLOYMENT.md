@@ -6,7 +6,7 @@ Your **Parking Management System** is now **fully tested, cross-platform compati
 
 ---
 
-## 📦 Complete Package Contents
+## ** Complete Package Contents **
 
 ```
 parking-management-system/
