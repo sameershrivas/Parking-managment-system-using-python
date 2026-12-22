@@ -27,7 +27,7 @@ Total: 2,578 lines of code and documentation
 
 ---
 
-## 🌟 Key Features Implemented
+## - Key Features Implemented
 
 ### ✅ Core Functionality
 - **Multi-vehicle support** (Car, Bike, Truck, Bus)
