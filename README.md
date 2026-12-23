@@ -8,7 +8,7 @@
 
 ---
 
-## Overview
+## -Overview
 This modern parking management system is designed to work seamlessly across **Windows**, **macOS**, and **Linux** platforms. The application automatically detects your platform and adapts its behavior accordingly.
 
 ## System Requirements
