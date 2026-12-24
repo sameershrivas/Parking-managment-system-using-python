@@ -39,7 +39,7 @@ env/
 Thumbs.db
 desktop.ini
 
-# Logs
+.# Logs
 *.log
 
 # Temporary files
